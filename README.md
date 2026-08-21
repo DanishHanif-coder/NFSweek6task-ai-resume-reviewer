@@ -25,7 +25,7 @@ Job seekers often apply for roles without knowing how well their resume matches 
 
 ## 🎬 Video Demo & Submission
 Watch the complete product walkthrough on LinkedIn:
-👉 [Watch Demo Video on LinkedIn](YOUR_LINKEDIN_POST_URL_HERE)
+👉 [Watch Demo Video on LinkedIn](https://www.linkedin.com/posts/danish-hanif-5839583bb_ai-generativeai-streamlit-ugcPost-7496355759845171200-WoG_/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGZ6ajMBNDJWRNIInsosvdqlP4Mh3ICMuDU)
 
 ---
 
